@@ -1,0 +1,12 @@
+{
+  "name": "pattern-strokes",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Local brand artwork extraction and patterned drawing studio",
+  "type": "module",
+  "engines": {"node": ">=22.13.0"},
+  "scripts": {"build": "node scripts/build.mjs"},
+  "dependencies": {"pdfjs-dist": "6.5.438", "ag-psd": "34.2.3", "utif": "3.1.0", "fflate": "0.8.3"},
+  "devDependencies": {"esbuild": "0.28.2"}
+}

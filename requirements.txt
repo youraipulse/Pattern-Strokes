@@ -1,0 +1,10 @@
+-c requirements-lock.txt
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.13.0+cpu; sys_platform != "darwin"
+torch==2.13.0; sys_platform == "darwin"
+transformers==5.16.1
+numpy==2.4.6
+Pillow==12.3.0
+huggingface-hub==1.15.0
+safetensors==0.8.0
+tokenizers==0.23.1

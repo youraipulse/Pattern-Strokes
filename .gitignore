@@ -1,0 +1,12 @@
+.venv/
+models/
+node_modules/
+__pycache__/
+*.py[cod]
+*.part
+.DS_Store
+.env
+uploads/
+outputs/
+playwright-report/
+test-results/
